@@ -1,0 +1,3 @@
+RewriteEngine On
+
+RewriteRule ^barberia/([a-zA-Z0-9-]+)$ barberia/index.php?slug=$1

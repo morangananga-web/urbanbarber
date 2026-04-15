@@ -1,0 +1,23 @@
+body{
+font-family:Arial;
+margin:40px;
+}
+
+header{
+background:black;
+color:white;
+padding:20px;
+}
+
+nav a{
+color:white;
+margin-right:20px;
+text-decoration:none;
+}
+
+button{
+padding:10px;
+background:black;
+color:white;
+border:none;
+}

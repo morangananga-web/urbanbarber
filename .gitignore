@@ -1,0 +1,17 @@
+# dependencias
+/vendor
+
+# config sensible
+.env
+includes/config.php
+
+# uploads (opcional según estrategia)
+uploads/*
+!uploads/.gitkeep
+
+# logs
+*.log
+
+# sistema
+.DS_Store
+Thumbs.db
